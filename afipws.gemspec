@@ -21,11 +21,9 @@ Gem::Specification.new do |s|
   s.add_development_dependency 'rspec'
   s.add_development_dependency 'mocha'
   s.add_development_dependency 'guard-rspec'
-  s.add_development_dependency 'rubocop'
   s.add_development_dependency 'pry'
-  s.add_development_dependency 'pry-byebug'
   s.add_dependency "builder"
-  s.add_dependency "savon", '~> 2.11.0'
+  s.add_dependency "savon", ">= 2.17.2", "< 3.0"
   s.add_dependency "httpclient"
   s.add_dependency "nokogiri"
   s.add_dependency "activesupport"
